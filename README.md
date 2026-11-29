@@ -54,7 +54,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jan-kubicek&theme=tokyo-night&hide_border=true" alt="Activity graph" />
+  <img src="https://ghchart.rshah.org/36BCF7/jan-kubicek" alt="Contribution chart" width="85%" />
 </p>
 
 ---
