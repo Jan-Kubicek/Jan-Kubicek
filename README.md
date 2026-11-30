@@ -45,8 +45,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jan-kubicek&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jan-kubicek&layout=compact&theme=tokyonight&hide_border=true&locale=en" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jan-kubicek&show_icons=true&theme=tokyonight&hide_border=true&locale=en&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jan-kubicek&layout=compact&theme=tokyonight&hide_border=true&locale=en&hide=html&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
