@@ -57,16 +57,9 @@
   <img src="https://ghchart.rshah.org/36BCF7/jan-kubicek" alt="Contribution chart" width="85%" />
 </p>
 
-<!--
-Až nastavíš GitHub Action (soubor .github/workflows/metrics.yml) a proběhne její první běh,
-odkomentuj následující blok. Zahrnuje privátní repozitáře a repozitáře kolegů/organizací.
-
 <p align="center">
   <img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
 </p>
--->
-
----
 
 ## 🤝 Connect with me
 
