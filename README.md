@@ -45,7 +45,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jan-kubicek&show_icons=true&theme=tokyonight&hide_border=true&locale=en&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jan-kubicek&show_icons=true&theme=tokyonight&hide_border=true&locale=en&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jan-kubicek&layout=compact&theme=tokyonight&hide_border=true&locale=en&hide=html&langs_count=8" alt="Top languages" />
 </p>
 
@@ -56,6 +56,15 @@
 <p align="center">
   <img src="https://ghchart.rshah.org/36BCF7/jan-kubicek" alt="Contribution chart" width="85%" />
 </p>
+
+<!--
+Až nastavíš GitHub Action (soubor .github/workflows/metrics.yml) a proběhne její první běh,
+odkomentuj následující blok. Zahrnuje privátní repozitáře a repozitáře kolegů/organizací.
+
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
+</p>
+-->
 
 ---
 
